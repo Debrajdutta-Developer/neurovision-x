@@ -1,0 +1,48 @@
+@import "./design-system.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#root {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Custom UI Utility classes */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  border: 1px solid currentColor;
+}
+
+/* Glassmorphism custom components */
+.neon-glass-panel {
+  @apply bg-cyber-panel backdrop-blur-xl border border-white/5 shadow-2xl transition-all duration-300;
+}
+
+.neon-glass-panel:hover {
+  border-color: rgba(0, 240, 255, 0.2);
+}
+
+.glow-btn-cyan {
+  @apply border border-cyber-cyan text-cyber-cyan bg-transparent hover:bg-cyber-cyan/10 transition-all duration-300 hover:shadow-glow-cyan;
+}
+
+.glow-btn-magenta {
+  @apply border border-cyber-magenta text-cyber-magenta bg-transparent hover:bg-cyber-magenta/10 transition-all duration-300 hover:shadow-glow-magenta;
+}
+
+.glow-btn-green {
+  @apply border border-cyber-green text-cyber-green bg-transparent hover:bg-cyber-green/10 transition-all duration-300 hover:shadow-glow-green;
+}

@@ -1,0 +1,19 @@
+# Node.js dependencies
+node_modules/
+
+# Production builds
+dist/
+dist-ssr/
+*.local
+
+# System/IDE caches & configs
+.gemini/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Tauri builds
+src-tauri/target/
+src-tauri/binaries/
